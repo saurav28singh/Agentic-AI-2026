@@ -1443,6 +1443,16 @@ img {
   transform: translateY(0);
 }
 
+.hero-card-btn.hero-card-btn-closed,
+.hero-card-btn.hero-card-btn-closed:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+  border-color: rgba(255, 255, 255, 0.14);
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
 /* Compact Deadline Row in Participate Panel */
 .hero-deadline {
   display: flex;
