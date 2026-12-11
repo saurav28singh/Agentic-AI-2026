@@ -8,11 +8,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=17">
   <script>try { localStorage.removeItem("aaiw-theme"); } catch (e) { } document.documentElement.setAttribute("data-theme", "dark");</script>
 </head>
 
-<body>
+<body class="prog-page">
 
   <header class="site-head">
     <div class="head-in">
@@ -54,203 +54,224 @@
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap band-grid">
-        <div class="band-head">
+    <section class="band prog-section">
+      <div class="wrap">
+        <div class="prog">
           <p class="eyebrow">Schedule</p>
-          <!-- <h2>Hour by hour</h2> -->
-          <!-- <p>Session titles, rooms and speakers appear here as they are confirmed.</p> -->
-        </div>
-        <div>
-          <h3 class="day-title">Day 1 &middot; Tuesday, 15 December</h3>
-          <p class="day-sub">09:00 &ndash; 21:30 IST</p>
-          <div class="sched">
-            <div class="sched-row is-flag">
-              <div class="t">09:00 &ndash; 10:00</div>
-              <div class="s">Inauguration</div>
-              <div class="k">Session</div>
-              <div class="r">TBA</div>
+
+          <div class="prog-print-head">
+            <p class="prog-print-title">Agentic AI Workshop 2026</p>
+            <p>15&ndash;16 December 2026 | IIT Delhi, Hauz Khas, New Delhi</p>
+            <p>Indian Institute of Technology Delhi | Yardi School of Artificial Intelligence</p>
+          </div>
+
+          <div class="prog-toolbar">
+            <div class="prog-tabs" role="tablist" aria-label="Programme days">
+              <button class="prog-tab" type="button" role="tab" id="prog-tab-all" data-view="all"
+                aria-controls="prog-days" aria-selected="true" tabindex="0">All Days</button>
+              <button class="prog-tab" type="button" role="tab" id="prog-tab-1" data-view="1"
+                aria-controls="prog-days" aria-selected="false" tabindex="-1">Day 1 &middot; 15 Dec</button>
+              <button class="prog-tab" type="button" role="tab" id="prog-tab-2" data-view="2"
+                aria-controls="prog-days" aria-selected="false" tabindex="-1">Day 2 &middot; 16 Dec</button>
             </div>
-            <div class="sched-row">
-              <div class="t">10:00 &ndash; 10:30</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">10:30 &ndash; 11:00</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">11:00 &ndash; 11:30</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row is-break">
-              <div class="t">11:30 &ndash; 11:45</div>
-              <div class="s">Tea break</div>
-              <div class="k">Break</div>
-              <div class="r"></div>
-            </div>
-            <div class="sched-row">
-              <div class="t">11:45 &ndash; 12:15</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">12:15 &ndash; 12:45</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">12:45 &ndash; 13:15</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row is-break">
-              <div class="t">13:15 &ndash; 15:00</div>
-              <div class="s">Lunch &amp; poster session</div>
-              <div class="k">Break</div>
-              <div class="r"></div>
-            </div>
-            <div class="sched-row is-flag">
-              <div class="t">15:00 &ndash; 16:30</div>
-              <div class="s">Panel discussion 1<small>Panelists to be announced</small></div>
-              <div class="k">Panel</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">16:30 &ndash; 17:00</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">17:00 &ndash; 17:30</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">17:30 &ndash; 18:00</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row is-flag">
-              <div class="t">18:00 &ndash; 19:30</div>
-              <div class="s">Panel discussion 2<small>Five or six panelists, to be announced</small></div>
-              <div class="k">Panel</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row is-break">
-              <div class="t">19:30 &ndash; 21:30</div>
-              <div class="s">Networking dinner</div>
-              <div class="k">Break</div>
-              <div class="r"></div>
+            <div class="prog-tools">
+              <div class="prog-search">
+                <label class="prog-sr" for="prog-q">Search the programme</label>
+                <svg class="prog-search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <input class="prog-search-input" id="prog-q" type="search" autocomplete="off"
+                  placeholder="Search speaker, session or theme&hellip;">
+                <button class="prog-clear" type="button" aria-label="Clear search" hidden>&times;</button>
+              </div>
+              <button class="btn btn-ghost btn-sm prog-print-btn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Print Schedule</button>
             </div>
           </div>
-          <h3 class="day-title">Day 2 &middot; Wednesday, 16 December</h3>
-          <p class="day-sub">08:00 &ndash; 14:30 IST &middot; afternoon sessions to be announced</p>
-          <div class="sched">
-            <div class="sched-row is-break">
-              <div class="t">08:00 &ndash; 09:00</div>
-              <div class="s">Breakfast</div>
-              <div class="k">Break</div>
-              <div class="r"></div>
-            </div>
-            <div class="sched-row">
-              <div class="t">09:00 &ndash; 09:30</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">09:30 &ndash; 10:00</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">10:00 &ndash; 10:30</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">10:30 &ndash; 11:00</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">11:00 &ndash; 11:30</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row is-break">
-              <div class="t">11:30 &ndash; 11:45</div>
-              <div class="s">Tea break</div>
-              <div class="k">Break</div>
-              <div class="r"></div>
-            </div>
-            <div class="sched-row">
-              <div class="t">11:45 &ndash; 12:15</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">12:15 &ndash; 12:45</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">12:45 &ndash; 13:15</div>
-              <div class="s">Invited talk<small>Speaker to be announced</small></div>
-              <div class="k">Talk</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">13:15 &ndash; 14:30</div>
-              <div class="s">Tutorial or demo &middot; Track 1<small>Instructors to be announced</small></div>
-              <div class="k">Tutorial</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">13:15 &ndash; 14:30</div>
-              <div class="s">Tutorial or demo &middot; Track 2<small>Instructors to be announced</small></div>
-              <div class="k">Tutorial</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">13:15 &ndash; 14:30</div>
-              <div class="s">Tutorial or demo &middot; Track 3<small>Instructors to be announced</small></div>
-              <div class="k">Tutorial</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">13:15 &ndash; 14:30</div>
-              <div class="s">Tutorial or demo &middot; Track 4<small>Instructors to be announced</small></div>
-              <div class="k">Tutorial</div>
-              <div class="r">TBA</div>
-            </div>
-            <div class="sched-row">
-              <div class="t">13:15 &ndash; 14:30</div>
-              <div class="s">Tutorial or demo &middot; Track 5<small>Instructors to be announced</small></div>
-              <div class="k">Tutorial</div>
-              <div class="r">TBA</div>
+
+          <div class="prog-days" id="prog-days" role="tabpanel" aria-labelledby="prog-tab-all">
+          <div class="prog-day" id="prog-day-1" data-day="1">
+            <h3 class="prog-day-title">Day 1 &middot; Tuesday, 15 December 2026</h3>
+            <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
+            <div class="prog-box">
+            <table class="prog-table">
+              <caption class="prog-sr">Day 1 &middot; Tuesday, 15 December 2026</caption>
+              <thead>
+                <tr>
+                  <th scope="col" class="prog-col-time">Time</th>
+                  <th scope="col" class="prog-col-session">Session</th>
+                  <th scope="col" class="prog-col-speaker">Speaker</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="prog-row prog-plain">
+                  <td class="prog-time">09:00 &ndash; 09:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Inauguration</p><p class="prog-s-desc">Inaugural address and overview of Yardi ScAI</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Director, IIT Delhi</p><p class="prog-meta">Head, Yardi School of Artificial Intelligence</p></td>
+                </tr>
+                <tr class="prog-row prog-plain">
+                  <td class="prog-time">09:30 &ndash; 09:45</td>
+                  <td class="prog-session"><p class="prog-s-title">Opening Remarks</p><p class="prog-s-desc">Setting the tone for the workshop</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Sandeep Kumar</p><p class="prog-meta">Associate Professor, Electrical Engineering &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-sci">
+                  <td class="prog-time">09:45 &ndash; 10:15</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Surya Ganguli</p><p class="prog-meta">Associate Professor of Applied Physics, Stanford University</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-sci">
+                  <td class="prog-time">10:15 &ndash; 10:45</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Karthik Raman</p><p class="prog-meta">Professor, Data Science and AI, and Biotechnology, IIT Madras</p></td>
+                </tr>
+                <tr class="prog-row prog-break">
+                  <td class="prog-time">10:45 &ndash; 11:15</td>
+                  <td class="prog-session" colspan="2"><p class="prog-s-title">Tea Break</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">11:15 &ndash; 11:45</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Nitish Naik</p><p class="prog-meta">Professor of Cardiology, AIIMS, New Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">11:45 &ndash; 12:15</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Mr. Srikanth Ramakrishnan</p><p class="prog-meta">Head, Commercial Data Science &amp; AI, Johnson &amp; Johnson Innovative Medicine</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">12:15 &ndash; 12:45</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Aparna Taneja</p><p class="prog-meta">Senior Research Scientist, Google DeepMind</p></td>
+                </tr>
+                <tr class="prog-row prog-break">
+                  <td class="prog-time">12:45 &ndash; 14:00</td>
+                  <td class="prog-session" colspan="2"><p class="prog-s-title">Lunch and Networking</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">14:00 &ndash; 14:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Prashant Warier</p><p class="prog-meta">Co-Founder &amp; Chief Executive Officer, Qure.ai</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-ent">
+                  <td class="prog-time">14:30 &ndash; 15:00</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Rahul Mishra</p><p class="prog-meta">Head, Data and Security Lab, Fujitsu Research India</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">15:00 &ndash; 15:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Tanmoy Chakraborty</p><p class="prog-meta">Professor, Electrical Engineering &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-break">
+                  <td class="prog-time">15:30 &ndash; 17:00</td>
+                  <td class="prog-session" colspan="2"><p class="prog-s-title">Tea, Poster Session and Exhibition</p><p class="prog-venue"><svg class="prog-pin" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>Poster Presentation: Red Square</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-sci">
+                  <td class="prog-time">17:00 &ndash; 17:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. N. M. Anoop Krishnan</p><p class="prog-meta">Associate Professor, Civil Engineering &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-sci">
+                  <td class="prog-time">17:30 &ndash; 18:00</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Raghunathan Rengaswamy</p><p class="prog-meta">Professor, Data Science and AI, and Chemical Engineering, IIT Madras</p></td>
+                </tr>
+                <tr class="prog-row prog-panel">
+                  <td class="prog-time">18:00 &ndash; 19:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Panel Discussion I</p><p class="prog-s-topic">&ldquo;The Brave New World of AI-Driven Discovery: Where Are We, and Where Do We Go from Here?&rdquo;</p></td>
+                  <td class="prog-speaker"><p class="prog-role"><strong>Moderator:</strong> <strong>Dr. Arijit Patra</strong>, Senior Principal Scientist, UCB Pharma</p><p class="prog-role"><strong>Panellists:</strong></p><ul class="prog-people"><li><strong>Prof. Parag Singla</strong>, Professor &amp; Joint Faculty, Yardi ScAI, IIT Delhi</li><li><strong>Prof. Manik Varma</strong>, Technical Fellow &amp; Corporate Vice President, Microsoft Research India</li><li><strong>Prof. Santanu Chaudhury</strong>, Honorary Professor, Electrical Engineering, IIT Delhi</li><li><strong>Prof. Nitish Naik</strong>, AIIMS, New Delhi</li><li><strong>Prof. Surya Ganguli</strong>, Stanford University</li><li><strong>Dr. Prashant Warier</strong>, Qure.ai</li></ul></td>
+                </tr>
+                <tr class="prog-row prog-gala">
+                  <td class="prog-time">20:00 &ndash; 21:45</td>
+                  <td class="prog-session" colspan="2"><p class="prog-gala-title">Gala Dinner</p><p class="prog-s-desc">An evening with speakers, panellists and delegates</p><p class="prog-venue"><svg class="prog-pin" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>Research and Innovation Park, IIT Delhi</p></td>
+                </tr>
+              </tbody>
+            </table>
             </div>
           </div>
-          <p class="note">Five tutorial and demo tracks run in parallel on Day 2 from 13:15.</p>
+
+          <div class="prog-day" id="prog-day-2" data-day="2">
+            <h3 class="prog-day-title">Day 2 &middot; Wednesday, 16 December 2026</h3>
+            <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
+            <div class="prog-box">
+            <table class="prog-table">
+              <caption class="prog-sr">Day 2 &middot; Wednesday, 16 December 2026</caption>
+              <thead>
+                <tr>
+                  <th scope="col" class="prog-col-time">Time</th>
+                  <th scope="col" class="prog-col-session">Session</th>
+                  <th scope="col" class="prog-col-speaker">Speaker</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="prog-row prog-talk prog-t-sci">
+                  <td class="prog-time">09:00 &ndash; 09:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Tarak Karmakar</p><p class="prog-meta">Associate Professor, Chemistry &amp; Associate Faculty, Yardi ScAI, IIT Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-ent">
+                  <td class="prog-time">09:30 &ndash; 10:00</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Ashutosh Modi</p><p class="prog-meta">Associate Professor, Computer Science and Engineering, IIT Kanpur</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">10:00 &ndash; 10:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Dinesh Raghu</p><p class="prog-meta">Senior Researcher, IBM Research India</p></td>
+                </tr>
+                <tr class="prog-row prog-break">
+                  <td class="prog-time">10:30 &ndash; 11:00</td>
+                  <td class="prog-session" colspan="2"><p class="prog-s-title">Tea Break</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-sci">
+                  <td class="prog-time">11:00 &ndash; 11:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Souvik Chakraborty</p><p class="prog-meta">Associate Professor, Applied Mechanics &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-ent">
+                  <td class="prog-time">11:30 &ndash; 12:00</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Hari Bhaskar</p><p class="prog-meta">Engineering Lead, Google</p></td>
+                </tr>
+                <tr class="prog-row prog-break">
+                  <td class="prog-time">12:00 &ndash; 13:30</td>
+                  <td class="prog-session" colspan="2"><p class="prog-s-title">Lunch</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-ent">
+                  <td class="prog-time">13:30 &ndash; 14:00</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Balaji Vasan Srinivasan</p><p class="prog-meta">Principal Scientist, Adobe Research India</p></td>
+                </tr>
+                <tr class="prog-row prog-talk prog-t-health">
+                  <td class="prog-time">14:00 &ndash; 14:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Dr. Vaibhav Rajan</p><p class="prog-meta">Senior Research Scientist, Google DeepMind</p></td>
+                </tr>
+                <tr class="prog-row prog-panel">
+                  <td class="prog-time">14:30 &ndash; 16:00</td>
+                  <td class="prog-session"><p class="prog-s-title">Panel Discussion II</p><p class="prog-s-topic">&ldquo;The Rise of Autonomous Agentic AI: Bridging Research, Innovation and Real-World Applications&rdquo;</p></td>
+                  <td class="prog-speaker"><p class="prog-role"><strong>Moderator:</strong> <strong>Dr. Ayush Maheshwari</strong>, Senior Solutions Architect, NVIDIA</p><p class="prog-role"><strong>Panellists:</strong></p><ul class="prog-people"><li><strong>Mr. Gaurav Tripathi</strong>, Co-Founder &amp; CTO, Partex.AI</li><li><strong>Ms. Amita Sharma</strong>, Senior Engineering Manager, Red Hat</li><li><strong>Dr. Nitendra Rajput</strong>, Senior Vice President &amp; Head, Mastercard AI Garage</li><li><strong>Dr. Alpan Raval</strong>, Chief Scientist, AI/ML, Wadhwani AI</li><li><strong>Prof. N. M. Anoop Krishnan</strong>, IIT Delhi</li></ul></td>
+                </tr>
+                <tr class="prog-row prog-plain">
+                  <td class="prog-time">16:00 &ndash; 16:30</td>
+                  <td class="prog-session"><p class="prog-s-title">Agentic AI: The Way Forward</p><p class="prog-s-desc">The big picture and future directions</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Prof. Mausam</p><p class="prog-meta">Professor of Computer Science &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
+                </tr>
+                <tr class="prog-row prog-plain">
+                  <td class="prog-time">16:30 &ndash; 16:50</td>
+                  <td class="prog-session"><p class="prog-s-title">Concluding Remarks and Vote of Thanks</p></td>
+                  <td class="prog-speaker"><p class="prog-name">Organising Committee</p></td>
+                </tr>
+                <tr class="prog-row prog-break">
+                  <td class="prog-time">17:00 onwards</td>
+                  <td class="prog-session" colspan="2"><p class="prog-s-title">Certificate Distribution</p></td>
+                </tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          </div>
+
+          <p class="prog-empty" role="status" hidden>No sessions match your search. Try a speaker name, session title or theme.</p>
+
+          <p class="prog-note">The programme is subject to change at the discretion of the Organising Committee.</p>
         </div>
       </div>
     </section>
@@ -384,6 +405,106 @@
   </footer>
   <script src="config.js"></script>
   <script src="site.js?v=8"></script>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll(".prog-tab"));
+      var days = Array.prototype.slice.call(document.querySelectorAll(".prog-day"));
+      var panel = document.getElementById("prog-days");
+      var input = document.getElementById("prog-q");
+      var clear = document.querySelector(".prog-clear");
+      var empty = document.querySelector(".prog-empty");
+      var printBtn = document.querySelector(".prog-print-btn");
+      if (!tabs.length || !panel) return;
+
+      var view = "all";
+
+      function norm(str) {
+        return (str || "").replace(/\s+/g, " ").toLowerCase();
+      }
+
+      // Searchable text per row: session + speaker cells (title, theme, names, affiliations, panellists)
+      var rows = Array.prototype.slice.call(document.querySelectorAll(".prog-row")).map(function (tr) {
+        var text = Array.prototype.map.call(tr.querySelectorAll(".prog-session, .prog-speaker"), function (td) {
+          return td.textContent;
+        }).join(" ");
+        return { el: tr, text: norm(text) };
+      });
+
+      function render() {
+        var q = norm(input ? input.value : "").trim();
+        if (q) view = "all";
+
+        tabs.forEach(function (t) {
+          var on = t.getAttribute("data-view") === view;
+          t.setAttribute("aria-selected", on ? "true" : "false");
+          t.tabIndex = on ? 0 : -1;
+          if (on) panel.setAttribute("aria-labelledby", t.id);
+        });
+
+        var total = 0;
+        days.forEach(function (day) {
+          var dayRows = rows.filter(function (r) { return day.contains(r.el); });
+          var matches = 0;
+          dayRows.forEach(function (r) {
+            var hit = !q || r.text.indexOf(q) !== -1;
+            r.el.hidden = !hit;
+            if (hit) matches++;
+          });
+          total += matches;
+          var inView = view === "all" || day.getAttribute("data-day") === view;
+          day.hidden = !inView || matches === 0;
+        });
+
+        if (clear) clear.hidden = !(input && input.value);
+        if (empty) empty.hidden = total !== 0;
+      }
+
+      function select(tab, focus) {
+        view = tab.getAttribute("data-view");
+        if (input && input.value && view !== "all") input.value = "";
+        render();
+        if (focus) tab.focus();
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () { select(tab, false); });
+        tab.addEventListener("keydown", function (e) {
+          var next = null;
+          if (e.key === "ArrowRight" || e.key === "ArrowDown") next = tabs[(i + 1) % tabs.length];
+          else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = tabs[(i - 1 + tabs.length) % tabs.length];
+          else if (e.key === "Home") next = tabs[0];
+          else if (e.key === "End") next = tabs[tabs.length - 1];
+          if (next) { e.preventDefault(); select(next, true); }
+        });
+      });
+
+      if (input) {
+        input.addEventListener("input", render);
+        input.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") { e.preventDefault(); input.value = ""; render(); }
+        });
+      }
+      if (clear) {
+        clear.addEventListener("click", function () {
+          input.value = "";
+          render();
+          input.focus();
+        });
+      }
+      if (printBtn) {
+        printBtn.addEventListener("click", function () { window.print(); });
+      }
+
+      var istDate = "";
+      try {
+        istDate = new Intl.DateTimeFormat("en-CA", {
+          timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit"
+        }).format(new Date());
+      } catch (err) { }
+      view = istDate === "2026-12-16" ? "2" : "all";
+      render();
+    })();
+  </script>
 </body>
 
 </html>

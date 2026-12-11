@@ -5646,3 +5646,769 @@ img {
     text-align: left;
   }
 }
+
+/* ==========================================================================
+   Programme page (table)
+   Day tabs + search + print, agenda tables styled after the original
+   .sched / .sched-row schedule. All classes prefixed "prog-".
+   ========================================================================== */
+.prog {
+  max-width: 1000px;
+  margin-inline: auto;
+  min-width: 0;
+}
+
+.prog-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.prog-print-head {
+  display: none;
+}
+
+/* Toolbar: tabs on the left, search + print on the right */
+.prog-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin: 14px 0 26px;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Tabs (button style) */
+.prog-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  padding-bottom: 10px;
+}
+
+.prog-tab {
+  font-family: var(--body);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: color .18s, border-color .18s, background .18s;
+}
+
+.prog-tab:hover {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+
+.prog-tab[aria-selected="true"] {
+  color: #0F1416;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.prog-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Search + print */
+.prog-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.prog-search {
+  position: relative;
+  width: 300px;
+  max-width: 100%;
+}
+
+.prog-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-soft);
+  pointer-events: none;
+}
+
+.prog-search-input {
+  width: 100%;
+  font: 400 14px/1.3 var(--body);
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 9px 36px 9px 36px;
+  outline: none;
+  transition: border-color .18s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.prog-search-input::placeholder {
+  color: var(--ink-soft);
+  opacity: 1;
+}
+
+.prog-search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  display: none;
+}
+
+.prog-search-input:focus {
+  border-color: var(--accent);
+}
+
+.prog-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: 400 20px/1 var(--body);
+  cursor: pointer;
+}
+
+.prog-clear:hover,
+.prog-clear:focus-visible {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--accent-wash) 70%, transparent);
+  outline: none;
+}
+
+.prog-clear[hidden] {
+  display: none;
+}
+
+.prog-print-btn {
+  flex: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Day blocks */
+.prog-day + .prog-day {
+  margin-top: 40px;
+}
+
+.prog-day[hidden] {
+  display: none;
+}
+
+.prog-day-title {
+  font-family: var(--display);
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.prog-swipe {
+  display: none;
+}
+
+.prog-empty {
+  font-size: 15px;
+  color: var(--ink-soft);
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 28px 22px;
+  margin: 0;
+  text-align: center;
+}
+
+.prog-empty[hidden] {
+  display: none;
+}
+
+/* Table box */
+.prog-box {
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.prog-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: transparent;
+  font-family: var(--body);
+}
+
+.prog-table th {
+  background: color-mix(in srgb, var(--paper) 55%, var(--panel));
+  color: var(--ink);
+  font: 600 10.5px/1.4 var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 13px 18px 13px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.prog-col-time { width: 150px; }
+.prog-col-session { width: 38%; }
+
+.prog-table td {
+  padding: 13px 18px 13px 0;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+
+.prog-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.prog-table td:first-child,
+.prog-table th:first-child {
+  padding-left: 18px;
+}
+
+.prog-table td p {
+  margin: 0;
+}
+
+.prog-row {
+  transition: background .18s;
+}
+
+.prog-row[hidden] {
+  display: none;
+}
+
+.prog-row:hover {
+  background: color-mix(in srgb, var(--accent-wash) 70%, transparent);
+}
+
+.prog-row:not(.prog-break):hover .prog-time {
+  color: var(--accent);
+}
+
+.prog-time {
+  font: 400 13px/1.5 var(--mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  transition: color .18s, background .18s;
+}
+
+/* Session column */
+.prog-s-title {
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.prog-s-desc,
+.prog-s-topic {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: 2px !important;
+}
+
+.prog-s-theme {
+  font: 500 10px/1.4 var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-top: 5px !important;
+}
+
+/* Speaker column */
+.prog-name {
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.prog-meta {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: 2px !important;
+}
+
+/* Flagged rows: inauguration, remarks, panels, gala dinner, closing */
+.prog-plain .prog-s-title,
+.prog-panel .prog-s-title,
+.prog-gala-title {
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* Panels */
+.prog-role {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.prog-role + .prog-role {
+  margin-top: 6px !important;
+}
+
+.prog-role strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.prog-people {
+  list-style: none;
+  margin: 2px 0 0;
+  padding: 0;
+}
+
+.prog-people li {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  padding: 1px 0;
+}
+
+/* Breaks */
+.prog-break {
+  background: color-mix(in srgb, var(--accent-wash) 60%, transparent);
+}
+
+.prog-break .prog-s-title {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+
+/* Venue line */
+.prog-venue {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: 4px !important;
+}
+
+.prog-pin {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  margin-top: 3px;
+  color: var(--ink-soft);
+}
+
+/* Footnote */
+.prog-note {
+  font-style: italic;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin: 24px 0 0;
+}
+
+/* Mobile: swipeable table with a sticky time column */
+@media (max-width: 767.98px) {
+  .prog {
+    max-width: none;
+  }
+
+  .prog-toolbar {
+    display: block;
+    border-bottom: 0;
+  }
+
+  .prog-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .prog-tab {
+    min-width: 0;
+    font-size: clamp(11px, 3.4vw, 14px);
+    padding: 8px 4px;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .prog-tools {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 16px 0 0;
+  }
+
+  .prog-search {
+    width: 100%;
+  }
+
+  .prog-search-input {
+    font-size: 16px;
+  }
+
+  .prog-print-btn {
+    align-self: flex-start;
+  }
+
+  .prog-day-title {
+    font-size: 21px;
+    margin-bottom: 6px;
+  }
+
+  .prog-swipe {
+    display: block;
+    font: 500 10px/1.4 var(--mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 0 0 10px;
+  }
+
+  .prog-box {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  .prog-table {
+    min-width: 640px;
+  }
+
+  .prog-col-time { width: 120px; }
+  .prog-col-session { width: 42%; }
+
+  .prog-table td:first-child,
+  .prog-table th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-shadow: 1px 0 0 var(--rule);
+  }
+
+  .prog-table th:first-child {
+    z-index: 2;
+  }
+
+  .prog-table td:first-child {
+    background: var(--panel);
+  }
+
+  .prog-break td:first-child {
+    background: color-mix(in srgb, var(--accent-wash) 60%, var(--panel));
+  }
+
+  .prog-row:hover td:first-child {
+    background: color-mix(in srgb, var(--accent-wash) 70%, var(--panel));
+  }
+
+  .prog-time {
+    font-size: 12px;
+    white-space: normal;
+  }
+
+  .prog-s-title,
+  .prog-name,
+  .prog-plain .prog-s-title,
+  .prog-panel .prog-s-title,
+  .prog-gala-title {
+    font-size: 15px;
+  }
+}
+
+/* Print: programme page only (body.prog-page). Website look (dark theme),
+   always both days, A4, real table layout with no overlap. */
+@page prog {
+  size: A4;
+  margin: 12mm;
+  background: #0D1112;
+}
+
+@media print {
+  html:has(body.prog-page) {
+    background: var(--paper) !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.prog-page {
+    page: prog;
+    background: var(--paper) !important;
+    color: var(--ink);
+    font: 400 10pt/1.45 var(--body);
+    overflow: visible !important;
+    width: auto !important;
+    max-width: none !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .prog-page *,
+  .prog-page *::before,
+  .prog-page *::after {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  /* Hide everything except the schedule */
+  body.prog-page > :not(main),
+  .prog-page main > :not(.prog-section),
+  .prog-page .prog-section > .wrap > :not(.prog),
+  .prog-page .prog > .eyebrow,
+  .prog-page .prog-toolbar,
+  .prog-page .prog-swipe,
+  .prog-page .prog-empty {
+    display: none !important;
+  }
+
+  .prog-page main,
+  .prog-page .prog-section,
+  .prog-page .prog-section > .wrap,
+  .prog-page .prog,
+  .prog-page .prog-days {
+    display: block !important;
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: var(--paper) !important;
+    overflow: visible !important;
+  }
+
+  /* Print header */
+  .prog-page .prog-print-head {
+    display: block !important;
+    text-align: center;
+    padding: 0 0 10pt;
+    margin: 0 0 14pt;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .prog-page .prog-print-head p {
+    margin: 0;
+    font: 400 9pt/1.5 var(--mono);
+    color: var(--ink-soft);
+  }
+
+  .prog-page .prog-print-head .prog-print-title {
+    font: 500 20pt/1.2 var(--display);
+    color: var(--ink);
+    margin-bottom: 5pt;
+  }
+
+  /* Both days, always; Day 2 on a new page */
+  .prog-page .prog-day,
+  .prog-page .prog-day[hidden] {
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  .prog-page #prog-day-2 {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .prog-page .prog-day-title {
+    font: 500 15pt/1.25 var(--display);
+    color: var(--ink);
+    margin: 0 0 8pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Table box: no scrolling, no fixed widths */
+  .prog-page .prog-box {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: var(--panel) !important;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+  }
+
+  .prog-page .prog-table {
+    display: table !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background: var(--panel) !important;
+    font-size: 10pt;
+  }
+
+  .prog-page .prog-table thead {
+    display: table-header-group !important;
+  }
+
+  .prog-page .prog-table tbody {
+    display: table-row-group !important;
+  }
+
+  .prog-page .prog-row,
+  .prog-page .prog-row[hidden],
+  .prog-page .prog-table thead tr {
+    display: table-row !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .prog-page .prog-table th,
+  .prog-page .prog-table td,
+  .prog-page .prog-table th:first-child,
+  .prog-page .prog-table td:first-child {
+    display: table-cell !important;
+    position: static !important;
+    left: auto !important;
+    z-index: auto !important;
+    height: auto !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+    vertical-align: top;
+    padding: 6pt 8pt !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--rule) !important;
+  }
+
+  .prog-page .prog-col-time { width: 14% !important; }
+  .prog-page .prog-col-session { width: 36% !important; }
+  .prog-page .prog-col-speaker { width: 50% !important; }
+
+  .prog-page .prog-table th {
+    background: color-mix(in srgb, var(--paper) 55%, var(--panel)) !important;
+    color: var(--ink);
+    font: 600 8pt/1.4 var(--mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    text-align: left;
+  }
+
+  .prog-page .prog-table td {
+    background: transparent !important;
+  }
+
+  .prog-page .prog-table tbody tr:last-child td {
+    border-bottom: 0 !important;
+  }
+
+  .prog-page .prog-row {
+    background: var(--panel) !important;
+  }
+
+  .prog-page .prog-break {
+    background: color-mix(in srgb, var(--accent-wash) 60%, var(--panel)) !important;
+  }
+
+  /* Text */
+  .prog-page .prog-time {
+    font: 400 9pt/1.45 var(--mono);
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-soft) !important;
+  }
+
+  .prog-page .prog-s-title,
+  .prog-page .prog-name,
+  .prog-page .prog-gala-title {
+    font-size: 10.5pt;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+
+  .prog-page .prog-plain .prog-s-title,
+  .prog-page .prog-panel .prog-s-title,
+  .prog-page .prog-gala-title {
+    font-weight: 600;
+  }
+
+  .prog-page .prog-name {
+    font-weight: 500;
+  }
+
+  .prog-page .prog-s-desc,
+  .prog-page .prog-s-topic,
+  .prog-page .prog-meta,
+  .prog-page .prog-role,
+  .prog-page .prog-people li,
+  .prog-page .prog-venue {
+    font-size: 8.5pt;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+
+  .prog-page .prog-role strong {
+    color: var(--ink);
+  }
+
+  .prog-page .prog-s-theme {
+    font: 500 7.5pt/1.4 var(--mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    margin-top: 3pt !important;
+  }
+
+  .prog-page .prog-break .prog-s-title {
+    font-size: 10pt;
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+
+  .prog-page .prog-venue {
+    display: flex;
+    gap: 4pt;
+  }
+
+  .prog-page .prog-pin {
+    width: 9pt;
+    height: 9pt;
+    margin-top: 1.5pt;
+    color: var(--ink-soft);
+  }
+
+  .prog-page .prog-note {
+    display: block !important;
+    font: italic 400 9pt/1.5 var(--body);
+    color: var(--ink-soft);
+    margin: 12pt 0 0 !important;
+  }
+}
