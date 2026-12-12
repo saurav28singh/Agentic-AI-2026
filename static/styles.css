@@ -6069,6 +6069,73 @@ img {
   color: var(--ink-soft);
 }
 
+/* Featured schedule cards (Poster Session & Gala Dinner) */
+.prog-row.prog-featured:hover {
+  background: transparent;
+}
+
+.prog-table td.prog-featured-cell {
+  padding: 10px 10px;
+}
+
+.prog-featured-card {
+  display: grid;
+  grid-template-columns: 131px minmax(0, 1fr);
+  align-items: start;
+  padding: 15px 16px 15px 7px;
+  background: linear-gradient(135deg, rgba(20, 38, 43, 0.94) 0%, rgba(15, 24, 28, 0.98) 100%);
+  border: 1px solid rgba(69, 214, 229, 0.36);
+  border-radius: 10px;
+  box-shadow: 0 0 22px rgba(69, 214, 229, 0.09), 0 6px 20px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.prog-featured:hover .prog-featured-card {
+  border-color: rgba(69, 214, 229, 0.56);
+  box-shadow: 0 0 28px rgba(69, 214, 229, 0.14), 0 8px 24px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.prog-featured-card .prog-time {
+  color: var(--accent);
+  font-weight: 500;
+  padding-top: 2px;
+}
+
+.prog-featured-tag {
+  display: inline-block;
+  font: 600 10px/1 var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(69, 214, 229, 0.1);
+  border: 1px solid rgba(69, 214, 229, 0.28);
+  border-radius: 999px;
+  padding: 4px 9px;
+  margin-bottom: 7px;
+}
+
+.prog-featured-card .prog-s-title,
+.prog-featured-card .prog-gala-title {
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.prog-featured-card .prog-s-desc {
+  color: rgba(255, 255, 255, 0.78);
+  margin-top: 4px !important;
+}
+
+.prog-featured-card .prog-venue {
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: 6px !important;
+}
+
+.prog-featured-card .prog-pin {
+  color: var(--accent);
+}
+
 /* Footnote */
 .prog-note {
   font-style: italic;
@@ -6213,6 +6280,34 @@ img {
   .prog-panel .prog-s-title,
   .prog-gala-title {
     font-size: 15px;
+  }
+
+  .prog-table td.prog-featured-cell {
+    position: static !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 8px 10px !important;
+  }
+
+  .prog-featured-card {
+    position: sticky;
+    left: 10px;
+    width: min(100%, calc(100vw - var(--gut-l) - var(--gut-r) - 22px));
+    box-sizing: border-box;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 14px 14px;
+    border-radius: 9px;
+  }
+
+  .prog-featured-card .prog-time {
+    font-size: 12.5px;
+    padding-top: 0;
+  }
+
+  .prog-featured-card .prog-s-title,
+  .prog-featured-card .prog-gala-title {
+    font-size: 15.5px;
   }
 }
 
@@ -6472,6 +6567,25 @@ img {
     height: 9pt;
     margin-top: 1.5pt;
     color: var(--ink-soft);
+  }
+
+  .prog-page .prog-table td.prog-featured-cell {
+    padding: 4pt !important;
+  }
+
+  .prog-page .prog-featured-card {
+    display: grid !important;
+    grid-template-columns: 14% 86%;
+    padding: 6pt 8pt;
+    border: 1px solid rgba(69, 214, 229, 0.45);
+    border-radius: 6pt;
+    background: color-mix(in srgb, var(--accent-wash) 75%, var(--panel)) !important;
+  }
+
+  .prog-page .prog-featured-tag {
+    font-size: 7pt;
+    padding: 2pt 6pt;
+    margin-bottom: 3pt;
   }
 
   .prog-page .prog-note {
