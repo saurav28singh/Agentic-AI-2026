@@ -5658,6 +5658,50 @@ img {
   min-width: 0;
 }
 
+/* Programme venue announcement banner */
+.prog-venue-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  margin: 0 0 24px;
+  background: linear-gradient(135deg, rgba(20, 35, 38, 0.88) 0%, rgba(16, 24, 28, 0.94) 100%);
+  border: 1px solid rgba(69, 214, 229, 0.28);
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(69, 214, 229, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.prog-venue-banner-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: rgba(69, 214, 229, 0.1);
+  border: 1px solid rgba(69, 214, 229, 0.24);
+  color: var(--accent);
+}
+
+.prog-venue-banner-icon svg {
+  display: block;
+}
+
+.prog-venue-banner-text {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.prog-venue-banner-text strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .prog-sr {
   position: absolute;
   width: 1px;
@@ -6040,6 +6084,30 @@ img {
     max-width: none;
   }
 
+  .prog-venue-banner {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 14px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+
+  .prog-venue-banner-icon {
+    width: 26px;
+    height: 26px;
+    margin-top: 1px;
+  }
+
+  .prog-venue-banner-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .prog-venue-banner-text {
+    font-size: 13.5px;
+    line-height: 1.48;
+  }
+
   .prog-toolbar {
     display: block;
     border-bottom: 0;
@@ -6191,6 +6259,7 @@ img {
   body.prog-page > :not(main),
   .prog-page main > :not(.prog-section),
   .prog-page .prog-section > .wrap > :not(.prog),
+  .prog-page .prog > .prog-venue-banner,
   .prog-page .prog > .eyebrow,
   .prog-page .prog-toolbar,
   .prog-page .prog-swipe,
