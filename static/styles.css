@@ -5652,6 +5652,14 @@ img {
    Day tabs + search + print, agenda tables styled after the original
    .sched / .sched-row schedule. All classes prefixed "prog-".
    ========================================================================== */
+.prog-page .page-head {
+  padding-bottom: clamp(20px, 3vw, 28px);
+}
+
+.prog-page .prog-section {
+  padding-top: clamp(20px, 3vw, 28px);
+}
+
 .prog {
   max-width: 1000px;
   margin-inline: auto;
@@ -5662,13 +5670,38 @@ img {
 .prog-venue-banner {
   display: flex;
   align-items: center;
-  gap: 12px;
+  justify-content: space-between;
+  gap: 16px;
   padding: 12px 18px;
-  margin: 0 0 24px;
+  margin: 0 0 22px;
   background: linear-gradient(135deg, rgba(20, 35, 38, 0.88) 0%, rgba(16, 24, 28, 0.94) 100%);
   border: 1px solid rgba(69, 214, 229, 0.28);
   border-radius: 10px;
   box-shadow: 0 0 20px rgba(69, 214, 229, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, box-shadow .2s ease;
+}
+
+.prog-venue-banner:hover {
+  border-color: rgba(69, 214, 229, 0.58);
+  background: linear-gradient(135deg, rgba(22, 42, 46, 0.94) 0%, rgba(16, 28, 33, 0.98) 100%);
+  box-shadow: 0 0 26px rgba(69, 214, 229, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.prog-venue-banner:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-color: rgba(69, 214, 229, 0.72);
+  box-shadow: 0 0 26px rgba(69, 214, 229, 0.2);
+}
+
+.prog-venue-banner-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
 }
 
 .prog-venue-banner-icon {
@@ -5689,6 +5722,7 @@ img {
 }
 
 .prog-venue-banner-text {
+  display: block;
   margin: 0;
   font-family: var(--body);
   font-size: 14.5px;
@@ -5699,6 +5733,22 @@ img {
 
 .prog-venue-banner-text strong {
   font-weight: 600;
+  color: var(--ink);
+}
+
+.prog-venue-banner-cta {
+  flex-shrink: 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .04em;
+  color: var(--accent);
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+
+.prog-venue-banner:hover .prog-venue-banner-cta,
+.prog-venue-banner:focus-visible .prog-venue-banner-cta {
   color: var(--ink);
 }
 
@@ -6152,11 +6202,18 @@ img {
   }
 
   .prog-venue-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+  }
+
+  .prog-venue-banner-main {
     align-items: flex-start;
     gap: 10px;
-    padding: 11px 14px;
-    margin-bottom: 20px;
-    border-radius: 8px;
+    width: 100%;
   }
 
   .prog-venue-banner-icon {
@@ -6173,6 +6230,11 @@ img {
   .prog-venue-banner-text {
     font-size: 13.5px;
     line-height: 1.48;
+  }
+
+  .prog-venue-banner-cta {
+    padding-left: 36px;
+    font-size: 11.5px;
   }
 
   .prog-toolbar {
