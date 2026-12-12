@@ -24,7 +24,7 @@
           alt="Yardi School of Artificial Intelligence, Indian Institute of Technology Delhi" width="520" height="38">
       </a>
       <div class="nav-group">
-                        <nav class="nav" id="nav" aria-label="Pages">
+        <nav class="nav" id="nav" aria-label="Pages">
           <a href="pre-event.html" class="nav-pre-event">Pre-Event</a>
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -69,207 +69,410 @@
             <div class="prog-tabs" role="tablist" aria-label="Programme days">
               <button class="prog-tab" type="button" role="tab" id="prog-tab-all" data-view="all"
                 aria-controls="prog-days" aria-selected="true" tabindex="0">All Days</button>
-              <button class="prog-tab" type="button" role="tab" id="prog-tab-1" data-view="1"
-                aria-controls="prog-days" aria-selected="false" tabindex="-1">Day 1 &middot; 15 Dec</button>
-              <button class="prog-tab" type="button" role="tab" id="prog-tab-2" data-view="2"
-                aria-controls="prog-days" aria-selected="false" tabindex="-1">Day 2 &middot; 16 Dec</button>
+              <button class="prog-tab" type="button" role="tab" id="prog-tab-1" data-view="1" aria-controls="prog-days"
+                aria-selected="false" tabindex="-1">Day 1 &middot; 15 Dec</button>
+              <button class="prog-tab" type="button" role="tab" id="prog-tab-2" data-view="2" aria-controls="prog-days"
+                aria-selected="false" tabindex="-1">Day 2 &middot; 16 Dec</button>
             </div>
             <div class="prog-tools">
               <div class="prog-search">
                 <label class="prog-sr" for="prog-q">Search the programme</label>
-                <svg class="prog-search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <svg class="prog-search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"
+                  focusable="false">
+                  <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
                 <input class="prog-search-input" id="prog-q" type="search" autocomplete="off"
                   placeholder="Search speaker, session or theme&hellip;">
                 <button class="prog-clear" type="button" aria-label="Clear search" hidden>&times;</button>
               </div>
-              <button class="btn btn-ghost btn-sm prog-print-btn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Print Schedule</button>
+              <button class="btn btn-ghost btn-sm prog-print-btn" type="button"><svg viewBox="0 0 24 24" width="16"
+                  height="16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v7H7z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>Print Schedule</button>
             </div>
           </div>
 
           <div class="prog-days" id="prog-days" role="tabpanel" aria-labelledby="prog-tab-all">
-          <div class="prog-day" id="prog-day-1" data-day="1">
-            <h3 class="prog-day-title">Day 1 &middot; Tuesday, 15 December 2026</h3>
-            <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
-            <div class="prog-box">
-            <table class="prog-table">
-              <caption class="prog-sr">Day 1 &middot; Tuesday, 15 December 2026</caption>
-              <thead>
-                <tr>
-                  <th scope="col" class="prog-col-time">Time</th>
-                  <th scope="col" class="prog-col-session">Session</th>
-                  <th scope="col" class="prog-col-speaker">Speaker</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="prog-row prog-plain">
-                  <td class="prog-time">09:00 &ndash; 09:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Inauguration</p><p class="prog-s-desc">Inaugural address and overview of Yardi ScAI</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Director, IIT Delhi</p><p class="prog-meta">Head, Yardi School of Artificial Intelligence</p></td>
-                </tr>
-                <tr class="prog-row prog-plain">
-                  <td class="prog-time">09:30 &ndash; 09:45</td>
-                  <td class="prog-session"><p class="prog-s-title">Opening Remarks</p><p class="prog-s-desc">Setting the tone for the workshop</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Sandeep Kumar</p><p class="prog-meta">Associate Professor, Electrical Engineering &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-sci">
-                  <td class="prog-time">09:45 &ndash; 10:15</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Surya Ganguli</p><p class="prog-meta">Associate Professor of Applied Physics, Stanford University</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-sci">
-                  <td class="prog-time">10:15 &ndash; 10:45</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Karthik Raman</p><p class="prog-meta">Professor, Data Science and AI, and Biotechnology, IIT Madras</p></td>
-                </tr>
-                <tr class="prog-row prog-break">
-                  <td class="prog-time">10:45 &ndash; 11:15</td>
-                  <td class="prog-session" colspan="2"><p class="prog-s-title">Tea Break</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">11:15 &ndash; 11:45</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Nitish Naik</p><p class="prog-meta">Professor of Cardiology, AIIMS, New Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">11:45 &ndash; 12:15</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Mr. Srikanth Ramakrishnan</p><p class="prog-meta">Head, Commercial Data Science &amp; AI, Johnson &amp; Johnson Innovative Medicine</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">12:15 &ndash; 12:45</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Aparna Taneja</p><p class="prog-meta">Senior Research Scientist, Google DeepMind</p></td>
-                </tr>
-                <tr class="prog-row prog-break">
-                  <td class="prog-time">12:45 &ndash; 14:00</td>
-                  <td class="prog-session" colspan="2"><p class="prog-s-title">Lunch and Networking</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">14:00 &ndash; 14:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Prashant Warier</p><p class="prog-meta">Co-Founder &amp; Chief Executive Officer, Qure.ai</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-ent">
-                  <td class="prog-time">14:30 &ndash; 15:00</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Rahul Mishra</p><p class="prog-meta">Head, Data and Security Lab, Fujitsu Research India</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">15:00 &ndash; 15:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Tanmoy Chakraborty</p><p class="prog-meta">Professor, Electrical Engineering &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-break">
-                  <td class="prog-time">15:30 &ndash; 17:00</td>
-                  <td class="prog-session" colspan="2"><p class="prog-s-title">Tea, Poster Session and Exhibition</p><p class="prog-venue"><svg class="prog-pin" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>Poster Presentation: Red Square</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-sci">
-                  <td class="prog-time">17:00 &ndash; 17:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. N. M. Anoop Krishnan</p><p class="prog-meta">Associate Professor, Civil Engineering &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-sci">
-                  <td class="prog-time">17:30 &ndash; 18:00</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Raghunathan Rengaswamy</p><p class="prog-meta">Professor, Data Science and AI, and Chemical Engineering, IIT Madras</p></td>
-                </tr>
-                <tr class="prog-row prog-panel">
-                  <td class="prog-time">18:00 &ndash; 19:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Panel Discussion I</p><p class="prog-s-topic">&ldquo;The Brave New World of AI-Driven Discovery: Where Are We, and Where Do We Go from Here?&rdquo;</p></td>
-                  <td class="prog-speaker"><p class="prog-role"><strong>Moderator:</strong> <strong>Dr. Arijit Patra</strong>, Senior Principal Scientist, UCB Pharma</p><p class="prog-role"><strong>Panellists:</strong></p><ul class="prog-people"><li><strong>Prof. Parag Singla</strong>, Professor &amp; Joint Faculty, Yardi ScAI, IIT Delhi</li><li><strong>Prof. Manik Varma</strong>, Technical Fellow &amp; Corporate Vice President, Microsoft Research India</li><li><strong>Prof. Santanu Chaudhury</strong>, Honorary Professor, Electrical Engineering, IIT Delhi</li><li><strong>Prof. Nitish Naik</strong>, AIIMS, New Delhi</li><li><strong>Prof. Surya Ganguli</strong>, Stanford University</li><li><strong>Dr. Prashant Warier</strong>, Qure.ai</li></ul></td>
-                </tr>
-                <tr class="prog-row prog-gala">
-                  <td class="prog-time">20:00 &ndash; 21:45</td>
-                  <td class="prog-session" colspan="2"><p class="prog-gala-title">Gala Dinner</p><p class="prog-s-desc">An evening with speakers, panellists and delegates</p><p class="prog-venue"><svg class="prog-pin" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>Research and Innovation Park, IIT Delhi</p></td>
-                </tr>
-              </tbody>
-            </table>
+            <div class="prog-day" id="prog-day-1" data-day="1">
+              <h3 class="prog-day-title">Day 1 &middot; Tuesday, 15 December 2026</h3>
+              <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
+              <div class="prog-box">
+                <table class="prog-table">
+                  <caption class="prog-sr">Day 1 &middot; Tuesday, 15 December 2026</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" class="prog-col-time">Time</th>
+                      <th scope="col" class="prog-col-session">Session</th>
+                      <th scope="col" class="prog-col-speaker">Speaker</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="prog-row prog-plain">
+                      <td class="prog-time">09:00 &ndash; 09:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Welcome Remarks</p>
+                        <p class="prog-s-desc">Inaugural address and overview of Yardi ScAI</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Parag Singla</p>
+                        <p class="prog-meta">Professor, Yardi ScAI and CSE, IIT Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-plain">
+                      <td class="prog-time">09:30 &ndash; 09:45</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Opening Remarks</p>
+                        <p class="prog-s-desc">Setting the tone for the workshop</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Sandeep Kumar</p>
+                        <p class="prog-meta">Associate Professor, Electrical Engineering &amp; Joint Faculty, Yardi
+                          ScAI, IIT Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-sci">
+                      <td class="prog-time">09:45 &ndash; 10:15</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Scientific Discovery</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Surya Ganguli</p>
+                        <p class="prog-meta">Associate Professor of Applied Physics, Stanford University</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-sci">
+                      <td class="prog-time">10:15 &ndash; 10:45</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Scientific Discovery</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Karthik Raman</p>
+                        <p class="prog-meta">Professor, Data Science and AI, and Biotechnology, IIT Madras</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-break">
+                      <td class="prog-time">10:45 &ndash; 11:15</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-s-title">Tea Break</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">11:15 &ndash; 11:45</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Nitish Naik</p>
+                        <p class="prog-meta">Professor of Cardiology, AIIMS, New Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">11:45 &ndash; 12:15</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Mr. Srikanth Ramakrishnan</p>
+                        <p class="prog-meta">Head, Commercial Data Science &amp; AI, Johnson &amp; Johnson Innovative
+                          Medicine</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">12:15 &ndash; 12:45</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Aparna Taneja</p>
+                        <p class="prog-meta">Senior Research Scientist, Google DeepMind</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-break">
+                      <td class="prog-time">12:45 &ndash; 14:00</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-s-title">Lunch and Networking</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">14:00 &ndash; 14:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Prashant Warier</p>
+                        <p class="prog-meta">Co-Founder &amp; Chief Executive Officer, Qure.ai</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-ent">
+                      <td class="prog-time">14:30 &ndash; 15:00</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Enterprise</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Rahul Mishra</p>
+                        <p class="prog-meta">Head, Data and Security Lab, Fujitsu Research India</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">15:00 &ndash; 15:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Tanmoy Chakraborty</p>
+                        <p class="prog-meta">Professor, Electrical Engineering &amp; Joint Faculty, Yardi ScAI, IIT
+                          Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-break">
+                      <td class="prog-time">15:30 &ndash; 17:00</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-s-title">Tea, Poster Session and Exhibition</p>
+                        <p class="prog-venue"><svg class="prog-pin" viewBox="0 0 24 24" width="14" height="14"
+                            aria-hidden="true" focusable="false">
+                            <path
+                              d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+                              fill="currentColor" />
+                          </svg>Poster Presentation: Red Square</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-sci">
+                      <td class="prog-time">17:00 &ndash; 17:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Scientific Discovery</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. N. M. Anoop Krishnan</p>
+                        <p class="prog-meta">Associate Professor, Civil Engineering &amp; Joint Faculty, Yardi ScAI, IIT
+                          Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-sci">
+                      <td class="prog-time">17:30 &ndash; 18:00</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Scientific Discovery</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Raghunathan Rengaswamy</p>
+                        <p class="prog-meta">Professor, Data Science and AI, and Chemical Engineering, IIT Madras</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-panel">
+                      <td class="prog-time">18:00 &ndash; 19:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Panel Discussion I</p>
+                        <p class="prog-s-topic">&ldquo;The Brave New World of AI-Driven Discovery: Where Are We, and
+                          Where Do We Go from Here?&rdquo;</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-role"><strong>Moderator:</strong> <strong>Dr. Arijit Patra</strong>, Senior
+                          Principal Scientist, UCB Pharma</p>
+                        <p class="prog-role"><strong>Panellists:</strong></p>
+                        <ul class="prog-people">
+                          <li><strong>Prof. Parag Singla</strong>, Professor &amp; Joint Faculty, Yardi ScAI, IIT Delhi
+                          </li>
+                          <li><strong>Prof. Manik Varma</strong>, Technical Fellow &amp; Corporate Vice President,
+                            Microsoft Research India</li>
+                          <li><strong>Prof. Santanu Chaudhury</strong>, Honorary Professor, Electrical Engineering, IIT
+                            Delhi</li>
+                          <li><strong>Prof. Nitish Naik</strong>, AIIMS, New Delhi</li>
+                          <li><strong>Prof. Surya Ganguli</strong>, Stanford University</li>
+                          <li><strong>Dr. Prashant Warier</strong>, Qure.ai</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-gala">
+                      <td class="prog-time">20:00 &ndash; 21:45</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-gala-title">Gala Dinner</p>
+                        <p class="prog-s-desc">An evening with speakers, panellists and delegates</p>
+                        <p class="prog-venue"><svg class="prog-pin" viewBox="0 0 24 24" width="14" height="14"
+                            aria-hidden="true" focusable="false">
+                            <path
+                              d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+                              fill="currentColor" />
+                          </svg>Research and Innovation Park, IIT Delhi</p>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="prog-day" id="prog-day-2" data-day="2">
+              <h3 class="prog-day-title">Day 2 &middot; Wednesday, 16 December 2026</h3>
+              <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
+              <div class="prog-box">
+                <table class="prog-table">
+                  <caption class="prog-sr">Day 2 &middot; Wednesday, 16 December 2026</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" class="prog-col-time">Time</th>
+                      <th scope="col" class="prog-col-session">Session</th>
+                      <th scope="col" class="prog-col-speaker">Speaker</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="prog-row prog-talk prog-t-sci">
+                      <td class="prog-time">09:00 &ndash; 09:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Scientific Discovery</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Tarak Karmakar</p>
+                        <p class="prog-meta">Associate Professor, Chemistry &amp; Associate Faculty, Yardi ScAI, IIT
+                          Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-ent">
+                      <td class="prog-time">09:30 &ndash; 10:00</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Enterprise</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Ashutosh Modi</p>
+                        <p class="prog-meta">Associate Professor, Computer Science and Engineering, IIT Kanpur</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">10:00 &ndash; 10:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Dinesh Raghu</p>
+                        <p class="prog-meta">Senior Researcher, IBM Research India</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-break">
+                      <td class="prog-time">10:30 &ndash; 11:00</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-s-title">Tea Break</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-sci">
+                      <td class="prog-time">11:00 &ndash; 11:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Scientific Discovery</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Souvik Chakraborty</p>
+                        <p class="prog-meta">Associate Professor, Applied Mechanics &amp; Joint Faculty, Yardi ScAI, IIT
+                          Delhi</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-ent">
+                      <td class="prog-time">11:30 &ndash; 12:00</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Enterprise</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Hari Bhaskar</p>
+                        <p class="prog-meta">Engineering Lead, Google</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-break">
+                      <td class="prog-time">12:00 &ndash; 13:30</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-s-title">Lunch</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-ent">
+                      <td class="prog-time">13:30 &ndash; 14:00</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI for Enterprise</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Balaji Vasan Srinivasan</p>
+                        <p class="prog-meta">Principal Scientist, Adobe Research India</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-talk prog-t-health">
+                      <td class="prog-time">14:00 &ndash; 14:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Invited Talk</p>
+                        <p class="prog-s-theme">AI in Healthcare</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Dr. Vaibhav Rajan</p>
+                        <p class="prog-meta">Senior Research Scientist, Google DeepMind</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-panel">
+                      <td class="prog-time">14:30 &ndash; 16:00</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Panel Discussion II</p>
+                        <p class="prog-s-topic">&ldquo;The Rise of Autonomous Agentic AI: Bridging Research, Innovation
+                          and Real-World Applications&rdquo;</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-role"><strong>Moderator:</strong> <strong>Dr. Ayush Maheshwari</strong>, Senior
+                          Solutions Architect, NVIDIA</p>
+                        <p class="prog-role"><strong>Panellists:</strong></p>
+                        <ul class="prog-people">
+                          <li><strong>Mr. Gaurav Tripathi</strong>, Co-Founder &amp; CTO, Partex.AI</li>
+                          <li><strong>Ms. Amita Sharma</strong>, Senior Engineering Manager, Red Hat</li>
+                          <li><strong>Dr. Nitendra Rajput</strong>, Senior Vice President &amp; Head, Mastercard AI
+                            Garage</li>
+                          <li><strong>Dr. Alpan Raval</strong>, Chief Scientist, AI/ML, Wadhwani AI</li>
+                          <li><strong>Prof. N. M. Anoop Krishnan</strong>, IIT Delhi</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-plain">
+                      <td class="prog-time">16:00 &ndash; 16:30</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Agentic AI: The Way Forward</p>
+                        <p class="prog-s-desc">The big picture and future directions</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Prof. Mausam</p>
+                        <p class="prog-meta">Professor of Computer Science &amp; Joint Faculty, Yardi ScAI, IIT Delhi
+                        </p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-plain">
+                      <td class="prog-time">16:30 &ndash; 16:50</td>
+                      <td class="prog-session">
+                        <p class="prog-s-title">Concluding Remarks and Vote of Thanks</p>
+                      </td>
+                      <td class="prog-speaker">
+                        <p class="prog-name">Organising Committee</p>
+                      </td>
+                    </tr>
+                    <tr class="prog-row prog-break">
+                      <td class="prog-time">17:00 onwards</td>
+                      <td class="prog-session" colspan="2">
+                        <p class="prog-s-title">Certificate Distribution</p>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
 
-          <div class="prog-day" id="prog-day-2" data-day="2">
-            <h3 class="prog-day-title">Day 2 &middot; Wednesday, 16 December 2026</h3>
-            <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
-            <div class="prog-box">
-            <table class="prog-table">
-              <caption class="prog-sr">Day 2 &middot; Wednesday, 16 December 2026</caption>
-              <thead>
-                <tr>
-                  <th scope="col" class="prog-col-time">Time</th>
-                  <th scope="col" class="prog-col-session">Session</th>
-                  <th scope="col" class="prog-col-speaker">Speaker</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="prog-row prog-talk prog-t-sci">
-                  <td class="prog-time">09:00 &ndash; 09:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Tarak Karmakar</p><p class="prog-meta">Associate Professor, Chemistry &amp; Associate Faculty, Yardi ScAI, IIT Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-ent">
-                  <td class="prog-time">09:30 &ndash; 10:00</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Ashutosh Modi</p><p class="prog-meta">Associate Professor, Computer Science and Engineering, IIT Kanpur</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">10:00 &ndash; 10:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Dinesh Raghu</p><p class="prog-meta">Senior Researcher, IBM Research India</p></td>
-                </tr>
-                <tr class="prog-row prog-break">
-                  <td class="prog-time">10:30 &ndash; 11:00</td>
-                  <td class="prog-session" colspan="2"><p class="prog-s-title">Tea Break</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-sci">
-                  <td class="prog-time">11:00 &ndash; 11:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Scientific Discovery</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Souvik Chakraborty</p><p class="prog-meta">Associate Professor, Applied Mechanics &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-ent">
-                  <td class="prog-time">11:30 &ndash; 12:00</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Hari Bhaskar</p><p class="prog-meta">Engineering Lead, Google</p></td>
-                </tr>
-                <tr class="prog-row prog-break">
-                  <td class="prog-time">12:00 &ndash; 13:30</td>
-                  <td class="prog-session" colspan="2"><p class="prog-s-title">Lunch</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-ent">
-                  <td class="prog-time">13:30 &ndash; 14:00</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI for Enterprise</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Balaji Vasan Srinivasan</p><p class="prog-meta">Principal Scientist, Adobe Research India</p></td>
-                </tr>
-                <tr class="prog-row prog-talk prog-t-health">
-                  <td class="prog-time">14:00 &ndash; 14:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Invited Talk</p><p class="prog-s-theme">AI in Healthcare</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Dr. Vaibhav Rajan</p><p class="prog-meta">Senior Research Scientist, Google DeepMind</p></td>
-                </tr>
-                <tr class="prog-row prog-panel">
-                  <td class="prog-time">14:30 &ndash; 16:00</td>
-                  <td class="prog-session"><p class="prog-s-title">Panel Discussion II</p><p class="prog-s-topic">&ldquo;The Rise of Autonomous Agentic AI: Bridging Research, Innovation and Real-World Applications&rdquo;</p></td>
-                  <td class="prog-speaker"><p class="prog-role"><strong>Moderator:</strong> <strong>Dr. Ayush Maheshwari</strong>, Senior Solutions Architect, NVIDIA</p><p class="prog-role"><strong>Panellists:</strong></p><ul class="prog-people"><li><strong>Mr. Gaurav Tripathi</strong>, Co-Founder &amp; CTO, Partex.AI</li><li><strong>Ms. Amita Sharma</strong>, Senior Engineering Manager, Red Hat</li><li><strong>Dr. Nitendra Rajput</strong>, Senior Vice President &amp; Head, Mastercard AI Garage</li><li><strong>Dr. Alpan Raval</strong>, Chief Scientist, AI/ML, Wadhwani AI</li><li><strong>Prof. N. M. Anoop Krishnan</strong>, IIT Delhi</li></ul></td>
-                </tr>
-                <tr class="prog-row prog-plain">
-                  <td class="prog-time">16:00 &ndash; 16:30</td>
-                  <td class="prog-session"><p class="prog-s-title">Agentic AI: The Way Forward</p><p class="prog-s-desc">The big picture and future directions</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Prof. Mausam</p><p class="prog-meta">Professor of Computer Science &amp; Joint Faculty, Yardi ScAI, IIT Delhi</p></td>
-                </tr>
-                <tr class="prog-row prog-plain">
-                  <td class="prog-time">16:30 &ndash; 16:50</td>
-                  <td class="prog-session"><p class="prog-s-title">Concluding Remarks and Vote of Thanks</p></td>
-                  <td class="prog-speaker"><p class="prog-name">Organising Committee</p></td>
-                </tr>
-                <tr class="prog-row prog-break">
-                  <td class="prog-time">17:00 onwards</td>
-                  <td class="prog-session" colspan="2"><p class="prog-s-title">Certificate Distribution</p></td>
-                </tr>
-              </tbody>
-            </table>
-            </div>
-          </div>
-          </div>
-
-          <p class="prog-empty" role="status" hidden>No sessions match your search. Try a speaker name, session title or theme.</p>
+          <p class="prog-empty" role="status" hidden>No sessions match your search. Try a speaker name, session title or
+            theme.</p>
 
           <p class="prog-note">The programme is subject to change at the discretion of the Organising Committee.</p>
         </div>
