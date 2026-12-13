@@ -9,6 +9,89 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css?v=24">
+  <style>
+    /* Programme page: on mobile, each table row becomes a vertical block (time, session, speaker). */
+    @media screen and (max-width: 768px) {
+      .prog-swipe {
+        display: none !important;
+      }
+
+      .prog-box {
+        overflow: visible;
+        overflow-x: visible;
+      }
+
+      .prog-box .prog-table,
+      .prog-box .prog-table tbody,
+      .prog-box .prog-table tr,
+      .prog-box .prog-table td {
+        display: block;
+        width: auto;
+        min-width: 0;
+      }
+
+      .prog-box .prog-table {
+        min-width: auto;
+        table-layout: auto;
+      }
+
+      .prog-box .prog-table thead {
+        display: none;
+      }
+
+      .prog-box .prog-row[hidden] {
+        display: none !important;
+      }
+
+      .prog-box .prog-table tr {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .prog-box .prog-table tbody tr:last-child {
+        border-bottom: 0;
+      }
+
+      .prog-box .prog-table td,
+      .prog-box .prog-table td:first-child,
+      .prog-box .prog-break td:first-child,
+      .prog-box .prog-row:hover td:first-child {
+        position: static;
+        left: auto;
+        z-index: auto;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+        background: transparent;
+        white-space: normal;
+        overflow-wrap: anywhere;
+      }
+
+      .prog-box .prog-time {
+        font-size: 12px;
+        margin-bottom: 4px;
+      }
+
+      .prog-box .prog-speaker {
+        margin-top: 10px;
+      }
+
+      .prog-box .prog-speaker:empty {
+        display: none;
+      }
+
+      .prog-box .prog-table td.prog-featured-cell {
+        padding: 0 !important;
+      }
+
+      .prog-box .prog-featured-card {
+        position: static;
+        left: auto;
+        width: auto;
+        max-width: 100%;
+      }
+    }
+  </style>
   <script>try { localStorage.removeItem("aaiw-theme"); } catch (e) { } document.documentElement.setAttribute("data-theme", "dark");</script>
 </head>
 
@@ -111,22 +194,16 @@
                   placeholder="Search speaker, session or theme&hellip;">
                 <button class="prog-clear" type="button" aria-label="Clear search" hidden>&times;</button>
               </div>
-              <button class="btn btn-ghost btn-sm prog-print-btn" type="button"><svg viewBox="0 0 24 24" width="16"
-                  height="16" aria-hidden="true" focusable="false">
-                  <path
-                    d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M7 14h10v7H7z"
-                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                </svg>Print Schedule</button>
             </div>
           </div>
 
           <div class="prog-days" id="prog-days" role="tabpanel" aria-labelledby="prog-tab-all">
             <div class="prog-day" id="prog-day-0" data-day="0">
-              <h3 class="prog-day-title">Day 0 &middot; Monday, 14 December 2026</h3>
+              <h3 class="prog-day-title">Day 0 &middot; 14 December (Pre-Event)</h3>
               <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
               <div class="prog-box">
                 <table class="prog-table">
-                  <caption class="prog-sr">Day 0 &middot; Monday, 14 December 2026</caption>
+                  <caption class="prog-sr">Day 0 &middot; 14 December (Pre-Event)</caption>
                   <thead>
                     <tr>
                       <th scope="col" class="prog-col-time">Time</th>
@@ -239,11 +316,11 @@
             </div>
 
             <div class="prog-day" id="prog-day-1" data-day="1">
-              <h3 class="prog-day-title">Day 1 &middot; Tuesday, 15 December 2026</h3>
+              <h3 class="prog-day-title">Day 1 &middot; 15 December</h3>
               <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
               <div class="prog-box">
                 <table class="prog-table">
-                  <caption class="prog-sr">Day 1 &middot; Tuesday, 15 December 2026</caption>
+                  <caption class="prog-sr">Day 1 &middot; 15 December</caption>
                   <thead>
                     <tr>
                       <th scope="col" class="prog-col-time">Time</th>
@@ -486,11 +563,11 @@
             </div>
 
             <div class="prog-day" id="prog-day-2" data-day="2">
-              <h3 class="prog-day-title">Day 2 &middot; Wednesday, 16 December 2026</h3>
+              <h3 class="prog-day-title">Day 2 &middot; 16 December</h3>
               <p class="prog-swipe" aria-hidden="true">Swipe to see more &rarr;</p>
               <div class="prog-box">
                 <table class="prog-table">
-                  <caption class="prog-sr">Day 2 &middot; Wednesday, 16 December 2026</caption>
+                  <caption class="prog-sr">Day 2 &middot; 16 December</caption>
                   <thead>
                     <tr>
                       <th scope="col" class="prog-col-time">Time</th>
@@ -789,7 +866,6 @@
       var input = document.getElementById("prog-q");
       var clear = document.querySelector(".prog-clear");
       var empty = document.querySelector(".prog-empty");
-      var printBtn = document.querySelector(".prog-print-btn");
       if (!tabs.length || !panel) return;
 
       var view = "all";
@@ -866,9 +942,6 @@
           render();
           input.focus();
         });
-      }
-      if (printBtn) {
-        printBtn.addEventListener("click", function () { window.print(); });
       }
 
       var istDate = "";
