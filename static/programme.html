@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
   <script>try { localStorage.removeItem("aaiw-theme"); } catch (e) { } document.documentElement.setAttribute("data-theme", "dark");</script>
 </head>
 
@@ -57,23 +57,28 @@
     <section class="band prog-section">
       <div class="wrap">
         <div class="prog">
-          <a class="prog-venue-banner"
-            href="https://www.google.com/maps/search/?api=1&query=Seminar+Hall+IIT+Delhi+Hauz+Khas+New+Delhi"
-            target="_blank" rel="noopener noreferrer"
-            aria-label="All talks and panel discussions will take place in the Seminar Hall. Get directions on Google Maps (opens in a new tab)">
-            <span class="prog-venue-banner-main">
+          <aside class="prog-venue-banner" aria-label="Venue announcement">
+            <div class="prog-venue-banner-main">
               <span class="prog-venue-banner-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                   <circle cx="12" cy="10" r="3"></circle>
                 </svg>
               </span>
-              <span class="prog-venue-banner-text">All talks and panel discussions will take place in the
-                <strong>Seminar Hall</strong>.</span>
-            </span>
-            <span class="prog-venue-banner-cta" aria-hidden="true">Get Directions &nearr;</span>
-          </a>
+              <div class="prog-venue-banner-copy">
+                <p class="prog-venue-banner-eyebrow">VENUE ANNOUNCEMENT</p>
+                <p class="prog-venue-banner-title">All Talks &amp; Panel Discussions</p>
+                <p class="prog-venue-banner-sub">will take place in the <strong class="prog-venue-banner-place">Seminar
+                    Hall, IIT Delhi.</strong></p>
+              </div>
+            </div>
+            <a class="prog-venue-banner-btn"
+              href="https://www.google.com/maps/search/?api=1&query=Seminar+Hall+IIT+Delhi+Hauz+Khas+New+Delhi"
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Get directions to Seminar Hall, IIT Delhi on Google Maps (opens in a new tab)">GET DIRECTIONS
+              <span aria-hidden="true">&nearr;</span></a>
+          </aside>
 
           <p class="eyebrow">Schedule</p>
 
