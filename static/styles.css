@@ -6084,6 +6084,10 @@ img {
   margin-top: 2px !important;
 }
 
+.prog-speaker-item + .prog-speaker-item {
+  margin-top: 10px;
+}
+
 /* Flagged rows: inauguration, remarks, panels, gala dinner, closing */
 .prog-plain .prog-s-title,
 .prog-panel .prog-s-title,
@@ -6704,6 +6708,10 @@ img {
 
   .prog-page .prog-name {
     font-weight: 500;
+  }
+
+  .prog-page .prog-speaker-item + .prog-speaker-item {
+    margin-top: 5pt;
   }
 
   .prog-page .prog-s-desc,
