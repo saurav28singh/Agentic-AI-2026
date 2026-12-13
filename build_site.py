@@ -98,7 +98,7 @@ FOOTER = """<footer class="foot">
 SPEAKERS = [
     ("ganguli", "Prof. Surya Ganguli"), ("manik", "Prof. Manik Varma"),
     ("balaji", "Dr. Balaji Vasan Srinivasan"),
-    ("prashant", "Dr. Prashant Warier"), ("patra", "Dr. Arijit Patra"),
+    ("patra", "Dr. Arijit Patra"),
     ("nitish", "Prof. Nitish Naik"), ("kartik", "Prof. Karthik Raman"),
     ("raghu", "Prof. Raghunathan Rengaswamy"),     ("ashutosh", "Prof. Ashutosh Modi"), ("aparna", "Dr. Aparna Taneja"),
     ("dinesh", "Dr. Dinesh Raghu"), ("nitendra", "Dr. Nitendra Rajput"),
@@ -800,15 +800,6 @@ pages["speakers.html"] = ("Speakers & Panels", "speakers.html",
               <p class="role">Professor of Cardiology</p>
               <p class="org">AIIMS, New Delhi</p>
               <p class="bio-copy">Professor of Cardiology at AIIMS, New Delhi, and Padma Shri recipient. His work encompasses interventional cardiology, cardiovascular diagnostics, and the rigorous, clinically validated translation of artificial intelligence technologies into patient care.</p>
-            </div>
-          </article>
-          <article class="bio">
-            <div class="bio-photo"><img src="photos/prashant.webp" alt="Dr. Prashant Warier" width="520" height="520" loading="lazy"></div>
-            <div class="bio-text">
-              <h3>Dr. Prashant Warier</h3>
-              <p class="role">Co-Founder &amp; Chief Executive Officer</p>
-              <p class="org">Qure.ai</p>
-              <p class="bio-copy">Co-Founder and CEO of Qure.ai and an IIT Delhi alumnus. He develops deep learning diagnostic algorithms for medical imaging, deploying automated screening solutions for tuberculosis, stroke, and lung cancer across over 100 countries.</p>
             </div>
           </article>
           <article class="bio">
